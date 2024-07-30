@@ -7,3 +7,6 @@ Feel free to take a look around... so far here are the pages that are "done":
   - [[Day of the Sun]]
   - [[Notable works of art]]
   - [[The Unburied]]
+* **Regions**
+  - **Bryten Knigdom**
+    - [[Bryten kingdom]]
