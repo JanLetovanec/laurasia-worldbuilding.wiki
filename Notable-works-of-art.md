@@ -37,7 +37,7 @@ A shanty about John's hay-days. Features almost everything - from John's slight 
 ### Firebrand sings
 **Shanty**
 
-Retelling of the John's final days. The shanty ends with John's flagship being sank by [the Shield]() with John on board.
+Retelling of the John's final days. The shanty ends with John's flagship being sank by [[the Shield|Steelboots mercenary companies#the-shield]] with John on board.
 
 However, true to his character, John accepts his defeat with humor and grace and the shanty continues in rather hopeful and cheerful manner, despite his supposed death.
    
