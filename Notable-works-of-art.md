@@ -25,7 +25,7 @@ Part murder mystery, part moral debate, part tragedy. A ghost claimed they solve
    
 ## Legend of John Firebrand
 
-Infamous pirate captain John Firebrand was, for a while, perhaps the most wanted pirate in the Southern waters. He always seemed to know where the [Bryten kingdom](https://www.worldanvil.com/w/laurasia-thenatasha/a/bryten-kingdom-organization) dreadnoughts are, and any other ship that would try and capture him was terribly surprised by being rammed by a burning wreck of a ship.... and having their ship be set on fire (hence the name).
+Infamous pirate captain John Firebrand was, for a while, perhaps the most wanted pirate in the Southern waters. He always seemed to know where the [[Bryten kingdom]] dreadnoughts are, and any other ship that would try and capture him was terribly surprised by being rammed by a burning wreck of a ship.... and having their ship be set on fire (hence the name).
 
 It took years of coordinated efforts, but eventually, a [certain mercenary company](https://www.worldanvil.com/w/laurasia-thenatasha/a/steelboots-mercenary-companies-organization) managed to get him for good and sank his ship. Thought John might be dead, his legacy lives on in the sea shanties that spread in his wake.
  
@@ -34,12 +34,12 @@ It took years of coordinated efforts, but eventually, a [certain mercenary compa
 
 A shanty about John's hay-days. Features almost everything - from John's slight craziness to burning down ships.
  
-Firebrand sings
-Shanty
+### Firebrand sings
+**Shanty**
 
 Retelling of the John's final days. The shanty ends with John's flagship being sank by [the Shield]() with John on board.
 
-However, true to his character, John accepts his defeat with humour and grace and the shanty continues in rather hopeful and cheerful manner, despite his supposed death.
+However, true to his character, John accepts his defeat with humor and grace and the shanty continues in rather hopeful and cheerful manner, despite his supposed death.
    
 ## Works of Doctor Setinski
 
@@ -50,7 +50,7 @@ Regardless, as mentioned, his works are generally historical fiction. Generally,
 ### Heist of the century
 **Play**
 
-A fictional retelling of a well-known event - a failed heist on the Empirial band of Lynxia. Features a brilliant planning by a shadowy enitity only known as The Invisible eminence, breath-taking chases along the corridors of the vaults and concludes with the perpetrator caught in the very last moment.
+A fictional retelling of a well-known event - a failed heist on the Empirial bank of [[Lynxia|Lynxian Empire]]. Features a brilliant planning by a shadowy entity only known as The Invisible eminence, breath-taking chases along the corridors of the vaults and concludes with the perpetrator caught in the very last moment.
  
 ### Blue rain
 **Novella**
@@ -83,7 +83,7 @@ The current serries consists of the following books so far:
 *   **Operation: Woman that wasn't** - a woman, whose body Ragnarians used to plant fake intel and left to be discovered by the enemy.
 *   **Operation: Forgotten lies** - story of a sleeper agent, with their memory wiped, waiting for the signal to spring back... or nor
 *   **Operation: Twice dead** - a rushed effort to fake the casaulty counts and turn the course of a battle
-*  ** Operation: Victorious defeat** - a battle that was won, but nobody was supposed to know.
+*   ** Operation: Victorious defeat** - a battle that was won, but nobody was supposed to know.
   
 ### Redcoats stories
 
