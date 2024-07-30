@@ -13,10 +13,14 @@ But life moved on. Being un-dead cannot possibly stop the ever-cheerful [[Galici
 
 
 
+
+
+
+
 </pre>
 
 ## Instability
-The [[Duke]] is now undead and is now known as *The Dead Duke*. However, he was stripped of his title. The original Marquess and most of the Council of that time were killed in the events that followed, and the land was slow to organize. In fact, many of the villages and cities are still rebuilding and the whole region is still recovering.
+The [[Duke|Galician noble titles#duke]] is now undead and is now known as *The Dead Duke*. However, he was stripped of his title. The original Marquess and most of the Council of that time were killed in the events that followed, and the land was slow to organize. In fact, many of the villages and cities are still rebuilding and the whole region is still recovering.
 
 There has been no new duke since, though recently a new vice-duke was appointed.  
 
