@@ -6,7 +6,7 @@ Ser John of Bryten was originally a [[Bryten|Bryten Kingdom]] knight, but later 
 ### Archmages of Westfort
 **Ballad**
 
-During the [[Ragnarian-Lynxian war]], perhaps the most famous conflict was the the battle of Westfort. Ragnarian battalion overextended and was driven back. A dozen of mages managed to escape and barricaded themselves in one of the captured Lynxian fortresses. Lynxian army had them surounded within hours and sent a envoy to negotiate a surrender. Part of this envoy, allegedly, was Ser John. Of course, Ragnarian archamges were having none of it and did not yield. The envoy was sent back, but John chose to remain with the mages.
+During the [[Ragnarian‐Lynxian war]], perhaps the most famous conflict was the the battle of Westfort. Ragnarian battalion overextended and was driven back. A dozen of mages managed to escape and barricaded themselves in one of the captured Lynxian fortresses. Lynxian army had them surounded within hours and sent a envoy to negotiate a surrender. Part of this envoy, allegedly, was Ser John. Of course, Ragnarian archamges were having none of it and did not yield. The envoy was sent back, but John chose to remain with the mages.
 
 The siege was long but the Lynxian victory was inevitable but the mages made them work hard for it. Lynxian suffered heavy losses, but a dozen of mages, however strong, eventually had to succumb to the never ending waves of Lynxian soldiers. All but one - saved by the Ragnarian cavalry set out to save the survivors.
      
