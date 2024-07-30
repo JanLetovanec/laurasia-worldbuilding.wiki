@@ -27,7 +27,7 @@ Part murder mystery, part moral debate, part tragedy. A ghost claimed they solve
 
 Infamous pirate captain John Firebrand was, for a while, perhaps the most wanted pirate in the Southern waters. He always seemed to know where the [[Bryten kingdom]] dreadnoughts are, and any other ship that would try and capture him was terribly surprised by being rammed by a burning wreck of a ship.... and having their ship be set on fire (hence the name).
 
-It took years of coordinated efforts, but eventually, a [[certain mercenary company|Sttelboots mercenary companies#the-shield]] managed to get him for good and sank his ship. Thought John might be dead, his legacy lives on in the sea shanties that spread in his wake.
+It took years of coordinated efforts, but eventually, a [[certain mercenary company|Steelboots mercenary companies#the-shield]] managed to get him for good and sank his ship. Thought John might be dead, his legacy lives on in the sea shanties that spread in his wake.
  
 ### Brigade on fire
 **Shanty**
