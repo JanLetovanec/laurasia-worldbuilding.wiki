@@ -8,7 +8,7 @@ But his legend began long time ago.
 ## The origins
 Lyriel used to rule over the land that is now north-west Lynxia, the province of Tanjin. Although Malin's father was no saint, he raised his son to be good and fair ruler. He instilled into him the ideals and philosophies that lead him to become the legend he is now. And thus, the young noble learned to appreciate and respect his subordinates - his soldiers, servants and farmers alike.
 
-Few nobles of his time were as popular. Many historians tend to call him Arthur of Lynxia - to draw the comparison between the Good King Arundel of [Bryten](). That being said, many argue that the Tanjin's relative distance from rest of the Lynxia's hardships made it a bit easier for him. Still, the word spread and so the stories were born.  
+Few nobles of his time were as popular. Many historians tend to call him Arthur of Lynxia - to draw the comparison between the Good King Arundel of [[Bryten|Bryten Kingdom]]. That being said, many argue that the Tanjin's relative distance from rest of the Lynxia's hardships made it a bit easier for him. Still, the word spread and so the stories were born.  
 
 ## The Lost Gold mine
 
@@ -105,7 +105,7 @@ The story of Lyriel's encounter with **The Northern beast** is the last known st
 
 The story begins in Tanjin palace. At this point, Lyriel was a go-to person in regards to any dangers to Lynxian lands. Sometimes even beyond Lynxia. Such was the case of the Northern Beast. Jintel, the ruler of North eastern regions, came seeking help into the Tanjin palace. There were reports of plundered villages - burned to the ground, missing caravans, entire farmlands on fire. Rumours of terrible roars and enormous beast. But there was nobody left alive to tell - only the ashes of the towns, and devastated lands hinted on the existence of the beast. And its territory was growing. Naturally, Jintel's allies were preoccupied with their own issues and none wanted to deal with the beast - fearing that provoking the beast may spread the misfortune to their lands. Therefore, Jintel asked Lyriel for help, his last port of call. Jintel had not even finished speaking, when Lyriel sent for Jinzier and asked his servants to ready his gear.
 
-In just a couple of days Lyriel was leading the platoon to march toward the beast, along with Captain Fanglin. Fanglin was a veteran and earned respect of his men on the battlefield. The few that chose to face the beast were sturdy folk, willing to follow Fanglin, or Lyriel, trough the gates of hell. The plan was to investigate the village to give them a sense of what they are going to fight. You see nobody quite knew what the beast was. We still don't as a matter of fact. Some claim it was a giant treant. Some claim it was a dragon. Some say it was [Obe]() himself. 
+In just a couple of days Lyriel was leading the platoon to march toward the beast, along with Captain Fanglin. Fanglin was a veteran and earned respect of his men on the battlefield. The few that chose to face the beast were sturdy folk, willing to follow Fanglin, or Lyriel, trough the gates of hell. The plan was to investigate the village to give them a sense of what they are going to fight. You see nobody quite knew what the beast was. We still don't as a matter of fact. Some claim it was a giant treant. Some claim it was a dragon. Some say it was [[Obe|Lynxian pantheon#obe-the-dreamer-of-the-sea]] himself. 
 
 Regardless, there was little to go on when they entered the village. Or rather, the place where village once stood. There was nothing but ash. And bones. Fanglin and Lyriel decided to set-up camp, while Lyriel examines the ruins and Jinzier performs the rites for those they managed to find. Suddenly, however, a high-pitched screech resonated across the village. Then head-aches. Soldiers started to bleed. As if that was not enough, dozens of fire elementals started to emerge seemingly from everywhere. It was Fanglins quick thinking that ultimately saved them. His troops were well-trained and despite the screeching managed to mobilize and form a defensive formation around Jinzier. Lyriel stood his ground, but got isolated unable to help the rest. Jinzier managed to conjure up the spell that helped with the horrible sound, but it was too late - two soldiers were already knocked unconscious and the rest of under a constant pummeling from the elementals. But Fanglin came through - he fended off those who would attacked the injured, and ordered the rest to push towards Lyriel. Once Lyriel was in range of the Jinzier's healing magics, he could resume the fight unhindered. Although it costed the squad most of their energies and potions, they managed to fell the spirits. However, the soldiers were severely injured. Some of them needed a surgeon and they could definitely not withstand another ambush like this. Fanglin wished to push towards the beast, claiming now that that they are half-way, they cannot turn back and his men are ready to do what is necessary. But Lyriel has  already sensed another wave coming and talked him out of it.
 
@@ -124,7 +124,7 @@ Inspecting the remains together with what Jinzier told him about the screech Lyr
 
 Deep within the beast's territory Jinzier realized the drain the counter-magics put on her and even though Lyriel tried to lend her his strength it was not enough. That combined with denser and denser patrols of elementals meant that their progress was increasingly difficult. Eventually Jinzier spell was bound to fail and indeed it did. Lyriel and Fanglin stood guard and braced themselves for the incoming screech and flood of minions. But then a strange figure started to shift through the bushes just outside of their field of vision. They shot a couple of crossbow shots at it, but it moved too quickly. Too quickly for Fanglin to reload. Then something knocked the crossbow out of his hands. But when the figure dashed towards Jinzier, Lyriel acted quickly and knocked the person down, but it rolled away before he could strike them down. A half-ling crouched just out of Lyriel's reach, tattered but sturdy set of armour, with a cloak torn short, barely covering his shoulder blades. A mild smirk appeared on half-ling's lips.
 
-> I did not know the [Redcoats]() 
+> I did not know the [[Redcoats]]
 >    would go to these lengths to get me. Still, I could not resist a damsel in distress. *wink*<br/>
 >    — The Little cloak
 
@@ -142,15 +142,15 @@ The group split up and found their own ways to cope with what happened on that m
 
 **Fanglin** remained in service for a couple of years, adopting much of the Lyriel's ideology. Although he was offered a better position by Jintel (and other neighbouring rulers), he declined all. After that he retired and remained in the region to this day. He can occasionally be seen roaming the mountain ranges. Some say he is still looking for Lyriel.
 
-**Little cloak** disappeared pretty much as quickly as he appeared. Technically, he is still a criminal, though there was very little effort (if any) to track him down. The rumour has it he picked up the Lyriel's mantel and deals with the enemies of Lynxia from behind the curtains. Some say he moved to [Galicia]()
-and joined [Dead man's cape]()
+**Little cloak** disappeared pretty much as quickly as he appeared. Technically, he is still a criminal, though there was very little effort (if any) to track him down. The rumour has it he picked up the Lyriel's mantel and deals with the enemies of Lynxia from behind the curtains. Some say he moved to [[Galicia|Republic of Galicia]]
+and joined [[Dead man's cape]]
    
 ## Present day
 
 >    I know not where he is... nor whether he still is.<br/>
 >    — *Mrs. Jinzier*
 
-There are many rumours surrounding Lyriel, when it comes to present day. Some say he never made from his encounter with the **Northern Beast**. Some speak of a pact with [Marb]() and that he became a spirit, haunting anything or anyone posing a danger to Tanjin. Some claim he simply retired.
+There are many rumours surrounding Lyriel, when it comes to present day. Some say he never made from his encounter with the **Northern Beast**. Some speak of a pact with [[Marb|Lynxian pantheon#marb-the-rememberer-of-death]] and that he became a spirit, haunting anything or anyone posing a danger to Tanjin. Some claim he simply retired.
 
 Regardless of the truth, the roads are safer now, forests less wilder, beasts are found in lesser numbers. Occasionally a villager who strayed too far from the road comes back with an interesting story. Nothing is certain, but evil elements always think twice now, when crossing Tanjin.
 
