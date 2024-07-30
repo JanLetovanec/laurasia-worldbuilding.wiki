@@ -92,4 +92,4 @@ Published by unknown author, these stories are the classic *who-dunnit*s and *ho
 ### Redcoats of Jantai
 **Novel serries, who-dunnit**
 
-Murder mysteries told through a perspective of [RID]() officer. Although the book claims the whole serries is fictional, many doubt this claim - certain names and facts are eerily similar to the real counter-parts... Notable book in this serries is **Redcoats of Jantai - The case of peculiar normalcy**.
+Murder mysteries told through a perspective of [[RID officer|Redcoats - Investigative Division]]. Although the book claims the whole serries is fictional, many doubt this claim - certain names and facts are eerily similar to the real counter-parts... Notable book in this serries is **Redcoats of Jantai - The case of peculiar normalcy**.
