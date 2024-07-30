@@ -10,4 +10,4 @@ Feel free to take a look around... so far here are the pages that are "done":
 * **Regions**
   - **Bryten Knigdom**
     - [[Bryten kingdom]]
-    - [[[Bryten Pantheon & Culture]]
+    - [[Bryten Pantheon & Culture]]
