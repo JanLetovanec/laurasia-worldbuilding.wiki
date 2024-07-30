@@ -24,7 +24,7 @@ Now with the population of Apulia turned undead but still mostly sapient - almos
 Galicians call these *people* the **Unburied**. They are free to roam the country and are citizens in their full right. They might make some people around them uneasy, sure, but they are allowed here in Galicia...  
 
 ## Mystery
-Little is known about what happened, and there is a lot of unanswered questions. Some say the first-dame is responsible, some blame the duke... there are some who believe this just another [[elven]] plot.
+Little is known about what happened, and there is a lot of unanswered questions. Some say the first-dame is responsible, some blame the duke... there are some who believe this just another [[elven|Elven kingdom]] plot.
 
 But there are more questions beyond "whom to blame". For example, [[The Inquisition]] has never actually sent in an Inquisitor, but why? First-dame was sending troops, merchants and basically everyone out of the city - anyone who would listen. But if she knew in advance, why would she stay? Or why was this confined to Bistont? How did the curse know to stop just at the borders of the Duchy?
 
