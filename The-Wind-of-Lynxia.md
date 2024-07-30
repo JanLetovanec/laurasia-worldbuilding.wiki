@@ -155,4 +155,7 @@ There are many rumours surrounding Lyriel, when it comes to present day. Some sa
 Regardless of the truth, the roads are safer now, forests less wilder, beasts are found in lesser numbers. Occasionally a villager who strayed too far from the road comes back with an interesting story. Nothing is certain, but evil elements always think twice now, when crossing Tanjin.
 
 # See also
+[[Lynxian Empire]] -Empire of shot and steel.
+
+[[Lynxian Pantheon]] - Story of loss, loyalty, hope and cowardice.
 
