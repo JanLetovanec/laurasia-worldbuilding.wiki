@@ -7,17 +7,7 @@ Nobody quite knows what happened that day in Bistont. It was a regular, sunny ev
 As if that was not enough, the undead activity in the Duchy went through the roof. Monsters were witnessed just appearing randomly in the woods. Villages pillaged by shadowy figures. The land was in chaos. For a while at least.
 
 But life moved on. Being un-dead cannot possibly stop the ever-cheerful [[Galicians|Republic of Galicia]]. Many undead retained their personalities, though some were driven insane by the very fact. There were a lot of deaths and damage and the region is still recovering from the sudden barrage of horror that raced through the duchy.  
-<pre>
 
-
-
-
-
-
-
-
-
-</pre>
 
 ## Instability
 The [[Duke|Galician noble titles#duke]] is now undead and is now known as *The Dead Duke*. However, he was stripped of his title. The original Marquess and most of the Council of that time were killed in the events that followed, and the land was slow to organize. In fact, many of the villages and cities are still rebuilding and the whole region is still recovering.
