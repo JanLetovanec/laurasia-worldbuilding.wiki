@@ -83,7 +83,7 @@ The current serries consists of the following books so far:
 *   **Operation: Woman that wasn't** - a woman, whose body Ragnarians used to plant fake intel and left to be discovered by the enemy.
 *   **Operation: Forgotten lies** - story of a sleeper agent, with their memory wiped, waiting for the signal to spring back... or nor
 *   **Operation: Twice dead** - a rushed effort to fake the casaulty counts and turn the course of a battle
-*   ** Operation: Victorious defeat** - a battle that was won, but nobody was supposed to know.
+*   **Operation: Victorious defeat** - a battle that was won, but nobody was supposed to know.
   
 ### Redcoats stories
 
