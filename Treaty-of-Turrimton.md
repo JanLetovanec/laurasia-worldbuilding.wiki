@@ -62,3 +62,7 @@ As for non-humans, the only ones who know about the treaties are [[Elves|Elven k
 
 ### Legacy
 Regardless of  what you or anyone might think of them now, these treaties prove humans are capable of throwing away their grudges and work together if they really need to. This inspired some to treat their lands not as separate nations but rather as a one giant human continent. Many organizations started to enact global influence, many nations open their trade routes to others.
+
+---
+# See also:
+- [[League of Kingdoms]] - Politicians, rulers and diplomats; all desperately trying to maintain peace... barely.
