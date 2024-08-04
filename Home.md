@@ -12,4 +12,5 @@ Feel free to take a look around... so far here are the pages that are "done":
   - **Bryten Knigdom**
     - [[Bryten kingdom]] - Pen is sometimes mightier than a sword. Certainly the case for Bryten.
     - [[Bryten Pantheon & Culture]]
-* 
+  - **Infinite Desert**
+    - [[Nomads of the Infinite Desert]] - barren lands, filled with criminals and gold.
