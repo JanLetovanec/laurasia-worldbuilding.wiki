@@ -111,3 +111,7 @@ The wealth is a sign of peace. It is a sign that the efforts are directed toward
 
 ## Domains & Symbol
 A (white) silk ribbon (usually tied in a bow)
+
+---
+# See also:
+[[Bryten kingdom]] - Pen is sometimes mightier than a sword. Certainly the case for Bryten.
