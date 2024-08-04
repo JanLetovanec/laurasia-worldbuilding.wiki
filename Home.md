@@ -2,13 +2,14 @@
 Feel free to take a look around... so far here are the pages that are "done":
 
 * **People**
-  - [[The Wind of Lynxia]]
+  - [[The Wind of Lynxia]] - A righteous ruler in the sea of greed and misfortune. A beacon of hope. 
 * **Events, Conflicts and documents**
-  - [[Day of the Sun]]
-  - [[Notable works of art]]
-  - [[The Unburied]]
-  - [[Treaty of Turrimton]]
+  - [[Day of the Sun]] - Do I need to say more?
+  - [[Notable works of art]] - Poetry, novels, stories, & plays from all corners of Laurasia
+  - [[The Unburied]] - City turned undead, but nobody quite knows why...
+  - [[Treaty of Turrimton]] - Legacy from the times when humankind stood united against a common threat
 * **Regions**
   - **Bryten Knigdom**
-    - [[Bryten kingdom]]
+    - [[Bryten kingdom]] - Pen is sometimes mightier than a sword. Certainly the case for Bryten.
     - [[Bryten Pantheon & Culture]]
+* 
