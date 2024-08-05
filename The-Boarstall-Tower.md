@@ -38,5 +38,5 @@ And finally, we have the academics. The mystery of the blue rain has puzzled man
 
 ---
 # See also
-[[City states of Memel]] - A land with a unique combination of wealth, industry, and complicated relationships.
+[[City states of Memel]] - A land with a unique combination of wealth, industry, and complicated relationships.<br>
 [[Steelboots mercenary companies]] - Centuries of martial prowess and ironclad resolve.
