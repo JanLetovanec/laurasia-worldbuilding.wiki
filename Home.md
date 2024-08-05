@@ -17,4 +17,4 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Nomad pantheon & Culture]] - Stories of playful adventures, romantic love, slain gods, and loss.
   - **City states of Memel**
     - [[City States of Memel]] - A land with a unique combination of wealth, industry, and complicated relationships.
-    - [[Boarstall tower]] - Reminder of sacrifice. A warning to the brave.
+    - [[The Boarstall tower and the blue rain]] - Reminder of sacrifice. A warning to the brave.
