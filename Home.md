@@ -19,3 +19,7 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[City States of Memel]] - A land with a unique combination of wealth, industry, and complicated relationships.
     - [[The Boarstall tower and the blue rain]] - Reminder of sacrifice. A warning to the brave.
     - [[Dark Knights of Memel]] - The first & last line of defense. A sword of an unarmed nation.
+  - **Lynxian Empire**
+    - [[Lynxian Empire]] - Empire of shot and steel.
+    - [[Lynxian Pantheon]] - Story of loss, loyalty, hope and cowardice.
+    - [[The Wind of Lynxia]] - A righteous ruler in the sea of greed and misfortune. A beacon of hope. 
