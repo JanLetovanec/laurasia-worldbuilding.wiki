@@ -25,6 +25,7 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[The Wind of Lynxia]] - A righteous ruler in the sea of greed and misfortune. A beacon of hope. 
   - **Elvaria**
     - [[Elven kingdom]] - Mages, scholars, and flying cities.
+    - [[Elven pantheon]] - Pantheon of one... as all non-human pantheons go. 
 
 **TBS**
 
