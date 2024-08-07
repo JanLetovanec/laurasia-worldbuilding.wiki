@@ -24,5 +24,6 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Lynxian Pantheon]] - Story of loss, loyalty, hope and cowardice.
     - [[The Wind of Lynxia]] - A righteous ruler in the sea of greed and misfortune. A beacon of hope. 
 
-**TBS*
+**TBS**
+
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
