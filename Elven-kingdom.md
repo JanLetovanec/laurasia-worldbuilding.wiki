@@ -6,4 +6,4 @@ The first one is the [[League of Kingdoms]] - with [[Bryten|Bryten kingdom]] as 
 The second, somewhat mysterious one, is the institute of [[The Inquisition]]. Inquisitors are well-respected (along with their authority and rights) on Elven soil, which is not true for any other professions (such as Kings, priests or ambassadors).
 
 # See also
-[[Elven pantheon]] - Pantheon of one... as all non-human pantheons go. 
+[[Elven Pantheon]] - Pantheon of one... as all non-human pantheons go. 
