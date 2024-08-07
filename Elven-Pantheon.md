@@ -24,7 +24,7 @@ One is expected to be a *jack of all trades*. Due to this, many chose to forfeit
 ### Libraries
 Elves like sharing their knowledge, rarely passing and opportunity to do so. They invented the idea of public research. Elves record almost everything and most of the history is reconstructed from Elven chronicles and books. Elves hoard books! Their libraries are greatest in terms of volume.
 
-When it comes to quality, this is a subject of ongoing debate. Certainly, their books collections are of good quality, but many consider the Libraries of [[Acaadia]] to be the best one.
+When it comes to quality, this is a subject of ongoing debate. Certainly, their books collections are of good quality, but many consider the Libraries of [[Acaadia|Independent land of Acaadia]] to be the best one.
 
 Furthermore, Elves believe that books hold power of their own. Laus teachings often idealize books. Being a librarian is somewhat of a popular job. It is the kind of job young elves often want to have when they get older.
 
