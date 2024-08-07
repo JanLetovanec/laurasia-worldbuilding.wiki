@@ -135,3 +135,7 @@ For Elves, a *heroic* death is way more personal. It is your own thing – you m
 
 ## Domains & symbols
 All, interestingly. Symbol is tree
+
+---
+# See also
+[[Elven kingdom]] - Mages, scholars, and flying cities.
