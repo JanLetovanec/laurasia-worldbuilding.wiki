@@ -15,7 +15,7 @@ It is considered a basic knowledge to know basics of magic, if not a spell-casti
 Intelligence is virtuous, incompetence (of any kind) is mostly a minor vice.
 
 > Assume malice not incompetence <br> 
-> - *old elven saying*
+> \- *old elven saying*
 
 Elves take education seriously. During they long lives they are often able to accumulate a lot of experience and knowledge, which they are generally quite proud of. It is quite common to for elves to become proud teachers, *showing off* their knowledge and having an opportunity to pass it on.
 
@@ -40,7 +40,7 @@ Elves took it upon themselves to protect the Weave. It is their responsibility n
 Furthermore, Elves pursue those who offend the Weave relentlessly with little to no mercy. It is rumored that there is a special unit – **Shadow guards** – a sort of secret service, that prosecutes those deemed blasphemous in eyes of the Weave.
 
 > By the Weave! 
-> - *elven curse*
+> \- *elven curse*
 
 > **Bending the Weave** – risking, testing the waters in dangerous manner
 
@@ -121,7 +121,7 @@ Elves have a strong sense of duty. They would go through great lengths to fulfil
 Brave one is the one who overcomes adversities of life. Namely, overcoming your fears is one of the greatest acts of courage for elves. Pushing trough despite the odds, self-sacrificing yourself or suffer – to pursue your goal, to save a friend or fulfill your duty. That is the true courage.
 
 > There is no courage when there is no fear.<br>
-> - *Elven saying*
+> \- *Elven saying*
 
 ### Mercy
 Showing mercy is seen as an act of courage. Some cultures may see granting mercy as act of weakness or cowardice - you do not have the guts to finish the deed. That is not the case here. Granting mercy is a great act of kindness, forgiveness, and courage.
