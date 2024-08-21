@@ -6,7 +6,7 @@ Many think this is a pessimistic view of things, but they see themselves as hope
 Stigr is said to be the first human to push back against the cold. He brought warmth, fire, and goodness to this world. He showed the rest, that there is another way. The way of good. And that it is worth fighting for.  
 
 ## Aspect of fleeting light
-Nordmen believe that much like fire needs to maintain, so does the morality of man. Being a good person requires a constant effort.
+Nordmen believe that much like fire needs to be maintained, so does the morality of man. Being a good person requires a constant effort.
 
 Those who chose this aspect understand that path piety is a marathon not a sprint. And many of them may not have great deeds under their belt, they help in the little ways they can.  
 
