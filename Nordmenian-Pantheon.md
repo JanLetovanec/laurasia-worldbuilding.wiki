@@ -1,4 +1,3 @@
-WIP========================
 # Stigr, the god of fire
 Nordmen believe that death, war, and evil are the default state of the universe. That all things, even humans, are evil on their own. But they also believe, that with enough will, we can push back against the corruption, and shine some of the good light into cold, evil world.
 
