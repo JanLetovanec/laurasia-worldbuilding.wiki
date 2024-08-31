@@ -29,7 +29,12 @@ Feel free to take a look around... so far here are the pages that are "done":
   - **Nordmenia**
     - [[Nordmenia]] - Pinnacle of human stubbornness and resilience.
     - [[Nordmenian Pantheon]] - Stories of futile struggles but also... of hope.
+  - **Ragnarian Empire**
+    - [[Ragnarian empire]] - 
+    - [[Ragnarian Pantheon]] - 
+    
 
 **TBS**
 
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
+- [[Ragnarian Giants]] - Stories bound in scarlet and hidden away... until they could be read again.
