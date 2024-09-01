@@ -30,8 +30,8 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Nordmenia]] - Pinnacle of human stubbornness and resilience.
     - [[Nordmenian Pantheon]] - Stories of futile struggles but also... of hope.
   - **Ragnarian Empire**
-    - [[Ragnarian empire]] - 
-    - [[Ragnarian Pantheon]] - 
+    - [[Ragnarian empire]] - Nation of conquerors, strategists and spies.
+    - [[Ragnarian Pantheon]] - Cunning gods, clever heroes and stories of law and order.
     
 
 **TBS**
