@@ -32,7 +32,8 @@ Feel free to take a look around... so far here are the pages that are "done":
   - **Ragnarian Empire**
     - [[Ragnarian empire]] - Nation of conquerors, strategists and spies.
     - [[Ragnarian Pantheon]] - Cunning gods, clever heroes and stories of law and order.
-    
+  - **Republic of Galicia**
+    - [[Republic of Galicia]] - Wealth, intrigue and politics - the cornerstones of Galicia
 
 **TBS**
 
