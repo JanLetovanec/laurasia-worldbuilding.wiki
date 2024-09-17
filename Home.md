@@ -34,8 +34,9 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Ragnarian Pantheon]] - Cunning gods, clever heroes and stories of law and order.
   - **Republic of Galicia**
     - [[Republic of Galicia]] - Wealth, intrigue and politics - the cornerstones of Galicia
-
+    - [[Galician pantheon]] - Twisted words of love, betrayal, and anger
 **TBS**
 
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
 - [[Ragnarian Giants]] - Stories bound in scarlet and hidden away... until they could be read again.
+- [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
