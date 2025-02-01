@@ -30,7 +30,7 @@ Boots arranged for the fortress to be cleaned and rebuilt to the current state a
 
 ## Visitors
 Gate was once regarded as heroes and earned a good will among many people. Some of them chose to pay their respects at this place.
-[[[The Boots mercenary company|Steelboots mercenary companies#the-boots]] holds a yearly commemoration for **the Gate**, and oddly enough [[Elves|Elven kingdom]] are often seen at the premises paying respect to the fallen heroes of the Gate.
+[[The Boots mercenary company|Steelboots mercenary companies#the-boots]] holds a yearly commemoration for **the Gate**, and oddly enough [[Elves|Elven kingdom]] are often seen at the premises paying respect to the fallen heroes of the Gate.
 
 The next category of the type of people that visit the **Boarstall tower** are historians. Some wish to simply visit the place of legends - legendary battle-ground and a resting place for one of the greatest mercenary companies. For some, what is left behind can be learned from - there are numerous diaries, chronicles and contracts left behind the Gate. It just might be next link in the undiscovered history. And there are some who just enjoy to listen to the Keeper leading them through the museum.
 
