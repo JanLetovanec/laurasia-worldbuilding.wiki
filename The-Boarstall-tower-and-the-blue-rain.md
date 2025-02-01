@@ -15,7 +15,7 @@ There was a slight confusion about what exactly happened, and who should own the
 Today, the maintenance is fully funded by donations, namely from **the Boots**, but some minor donations come from the **Elves** and general public. Administratively, the place is owned by The Boots, but the tower maintains a relative autonomy with **the Keeper** functioning as the head of the staff, museum guide, and manager of all things concerning the tower.
   
 ## Purpose
-Originally, this was a [[Memel|City states of Memel] tower / fortress. There are numerous caverns at the base of the cliff the tower is built on, and it is believed that the tower was constructed to look for the beasts that emerged from the caves. However, no monsters have been reported in the vicinity of the tower for a long time...
+Originally, this was a [[Memel|City states of Memel]] tower / fortress. There are numerous caverns at the base of the cliff the tower is built on, and it is believed that the tower was constructed to look for the beasts that emerged from the caves. However, no monsters have been reported in the vicinity of the tower for a long time...
 
 Today, this site serves as a memorial and is open to public. People come here to pay respect to the once heroes of [[The Broken Gate|Steelboots mercenary companies#the-gate]]. There is a small museum set-up detailing some of their feats and exploits.
 
