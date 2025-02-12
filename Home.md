@@ -35,7 +35,9 @@ Feel free to take a look around... so far here are the pages that are "done":
   - **Republic of Galicia**
     - [[Republic of Galicia]] - Wealth, intrigue and politics - the cornerstones of Galicia
     - [[Galician pantheon]] - Twisted words of love, betrayal, and anger
-
+* **Titles & Profesions**
+  - **Acadic Honorifics**
+    - [[Acadic Honorifics]] - The most prestigous degrees curious mind can achieve.
 
 **TBS**
 
