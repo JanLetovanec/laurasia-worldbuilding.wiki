@@ -59,11 +59,11 @@ Some jokingly say, that you will get paid, get free food and free bed for not do
 
 ## Accoutrements & Equipment
 
-    * Decree of Grant Wizardry
-    *Academic gown
-    * Ashes of your [[Magelight]] and [[Dragonlight]] hats (if they were available)
-    * Grand hat
-    * Grant wizard quarters
+* Decree of Grant Wizardry
+* Academic gown
+* Ashes of your [[Magelight]] and [[Dragonlight]] hats (if they were available)
+* Grand hat
+* Grant wizard quarters
 
 ## Grounds for Removal/Dismissal
 Unlike any other degree, you will be stripped of this degree on your death. This is mostly due to a singular case, where they once revived a former Grand Necromancer, and then there were 2 Grand Necromancer. This got quickly resolved, and this new rule was put in place.
