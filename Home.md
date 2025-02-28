@@ -41,6 +41,7 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Arch Wizard]]
     - [[Grand Wizard]]
     - [[Dragonlight]]
+    - [[Magelight]]
 
 **TBS**
 
