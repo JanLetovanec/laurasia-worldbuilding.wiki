@@ -50,3 +50,4 @@ Feel free to take a look around... so far here are the pages that are "done":
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
 - [[Ragnarian Giants]] - Stories bound in scarlet and hidden away... until they could be read again.
 - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
+- [[The Inquisition]] - The righteous seekers of truth. A force against corruption. And a glorified detective agency - all in one neat bundle. 
