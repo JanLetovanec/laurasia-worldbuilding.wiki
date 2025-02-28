@@ -29,6 +29,7 @@ Magelights are well respected among the academic communities.
 In addition, they can question any non-archived papers for plagiarism, poor-research practices and other aspects. This may involve forcing the author to see the Magelight in some cases.
 
 Furthermore, they allowed to request access to any ongoing research (in their field of study). While published research is in public domain, ongoing research are considered private, and are only accessible to anyone working on the project and Magelights (+ higher degrees).
+
 Finally, a Magelight is often required to certify certain standards, or resolve certain issues by law, which gives Magelight pretty lucrative career opportunities.
 
 ## Accoutrements & Equipment
