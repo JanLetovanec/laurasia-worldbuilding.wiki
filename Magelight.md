@@ -2,6 +2,13 @@ One of the lower-ranking [[Acadic Honorifics]]. People  being granted this title
 
 People not in studying at university with this title are often very successful in their respective branches, and are often senior arcane advisors or engineers.
 
+| | |
+| -------- | ------- |
+| Form of Address | Doctor |
+| Also known as | Greater intellect of ... |
+| Equivalent degrees | Prior to the unification act, Dragonlight is roughly equivalent to: <br> <ul><li>Doctor proper (Lynxian university)</li><li>Saviant superiore (Galicia)</li><li>Minor Taumachvellian (Elvaria)</li><li>Rubyworker maximus (Dwarven kingdom)</li></ul> |
+| Length of Term | Until disgraced |
+
 ## Requirements
 
 * basic education
