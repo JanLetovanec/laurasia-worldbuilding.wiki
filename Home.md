@@ -37,11 +37,12 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Galician pantheon]] - Twisted words of love, betrayal, and anger
 * **Titles & Profesions**
   - **Acadic Honorifics**
-    - [[Acadic Honorifics]] - The most prestigous degrees curious mind can achieve.
+    - [[Acadic Honorifics]] - The most prestigous degrees curious mind can achieve
     - [[Arch Wizard]]
     - [[Grand Wizard]]
     - [[Dragonlight]]
     - [[Magelight]]
+    - [[Sagelight]]
 
 **TBS**
 
