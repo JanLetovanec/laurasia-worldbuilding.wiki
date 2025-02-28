@@ -43,6 +43,7 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Dragonlight]]
     - [[Magelight]]
     - [[Sagelight]]
+  - [[Inquisitor]] - Incorruptable spirit, ever-watchful eyes and unstoppable will... a force to be reckoned with.
 
 **TBS**
 
