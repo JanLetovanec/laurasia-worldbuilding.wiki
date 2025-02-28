@@ -4,6 +4,13 @@ This is the sort of degree you obtain if you do not want to dedicate yourself to
 
 It is fairly common to see people with this degree in major cities, and you could still one or two in some other settlements.
 
+| | |
+| -------- | ------- |
+| Form of Address | Scholar |
+| Also known as | Intellect |
+| Equivalent degrees | Prior to the unification act, Dragonlight is roughly equivalent to: <br> <ul><li>Doctor improper (Lynxian university)</li><li>Saviant inferiore (Galicia)</li><li>Magister Machvellian (Elvaria)</li><li>Marbleworker (Dwarven kingdom)</li></ul> |
+| Length of Term | Until disgraced |
+
 ## Requirements
 * basic education
 * advanced education
@@ -13,16 +20,14 @@ It is fairly common to see people with this degree in major cities, and you coul
 After passing the your exams, there celebrations are in place, where you obtain your degree. Exact nature of this ceremony varies from nation to nation.
 
 ## Benefits
-Many professions require considerable expertise in their respecitve fields, and [Sagelight](https://www.worldanvil.com/w/laurasia-thenatasha/a/sagelight-rank)
-degree is a good indicator that you know your stuff.
+Many professions require considerable expertise in their respecitve fields, and [[Sagelight]] degree is a good indicator that you know your stuff.
 
 You also get to know people high in the academic circles, and academics are more likely to respond positively to their own.
 
 ## Accoutrements & Equipment
-
-    Academic gown
-    Certificate of Sagelight expertise
-    Green ribbon (if your results were exceptional)
+* Academic gown
+* Certificate of Sagelight expertise
+* Green ribbon (if your results were exceptional)
 
 ## Grounds for Removal/Dismissal
 See [disgraced / Prosecution of the Oathbreaker](https://github.com/JanLetovanec/laurasia-worldbuilding/wiki/Magelight#grounds-for-removaldismissal).
