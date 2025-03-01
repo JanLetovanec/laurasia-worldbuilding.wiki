@@ -35,6 +35,7 @@ Feel free to take a look around... so far here are the pages that are "done":
   - **Republic of Galicia**
     - [[Republic of Galicia]] - Wealth, intrigue and politics - the cornerstones of Galicia
     - [[Galician pantheon]] - Twisted words of love, betrayal, and anger
+    - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
 * **Titles & Profesions**
   - **Acadic Honorifics**
     - [[Acadic Honorifics]] - The most prestigous degrees curious mind can achieve
@@ -44,6 +45,8 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Magelight]]
     - [[Sagelight]]
   - [[Inquisitor]] - Incorruptable spirit, ever-watchful eyes and unstoppable will... a force to be reckoned with.
+  - [[Dark Knights of Memel]] - The first & last line of defense. A sword of an unarmed nation.
+  - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
 
 **TBS**
 
