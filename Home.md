@@ -47,10 +47,10 @@ Feel free to take a look around... so far here are the pages that are "done":
   - [[Inquisitor]] - Incorruptable spirit, ever-watchful eyes and unstoppable will... a force to be reckoned with.
   - [[Dark Knights of Memel]] - The first & last line of defense. A sword of an unarmed nation.
   - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
+  - [[Ragnarian Giants]] - Stories bound in scarlet and hidden away... until they could be read again.
 
 **TBS**
 
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
-- [[Ragnarian Giants]] - Stories bound in scarlet and hidden away... until they could be read again.
 - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
 - [[The Inquisition]] - The righteous seekers of truth. A force against corruption. And a glorified detective agency - all in one neat bundle. 
