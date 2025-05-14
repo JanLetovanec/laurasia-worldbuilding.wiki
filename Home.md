@@ -48,7 +48,7 @@ Feel free to take a look around... so far here are the pages that are "done":
   - [[Dark Knights of Memel]] - The first & last line of defense. A sword of an unarmed nation.
   - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
   - [[Ragnarian Giants]] - Stories bound in scarlet and hidden away... until they could be read again.
-
+  - [[Redcoats - Investigative Division]] - Brilliance of mind combined with might of steel. A bane of rogue mages.
 **TBS**
 
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
