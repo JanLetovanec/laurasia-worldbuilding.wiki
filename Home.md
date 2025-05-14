@@ -52,5 +52,4 @@ Feel free to take a look around... so far here are the pages that are "done":
 **TBS**
 
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
-- [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
 - [[The Inquisition]] - The righteous seekers of truth. A force against corruption. And a glorified detective agency - all in one neat bundle. 
