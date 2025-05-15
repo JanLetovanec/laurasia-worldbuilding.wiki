@@ -55,6 +55,7 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[The unified theory of magic]]
     - [[Goron's classification of magical styles]]
     - [[Theories of magic (and their weakpoints)]]
+
 **TBS**
 
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
