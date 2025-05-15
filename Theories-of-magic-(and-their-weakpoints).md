@@ -93,7 +93,7 @@ I think it is unfair to criticize this model for not modelling thing outside the
 However, which is way more serious is the number one theology question: Why do humans have so many gods?<br>
 Elves only have one. Dwarves only have one. Even Orcs only have one! It is not clear what happened and this is the Philosopher's stone for theologians. So if you find the answer, be sure to share!
 
-Another slightly related problem (although I suppose it is more of a theological matter) is that [[Elven god|Elven Pantheon]] is positive in tone (think of this as good guys of most pantheons). However, both Dwarven and Orcish gods are more pessimistic in tone (similarly to [[Lynxian pantheon & culture]]).
+Another slightly related problem (although I suppose it is more of a theological matter) is that [[Elven god|Elven Pantheon]] is positive in tone (think of this as good guys of most pantheons). However, both Dwarven and Orcish gods are more pessimistic in tone (similarly to [[Lynxian Pantheon]]).
   
 ## Master source theory
 This model is completely orthogonal to weave theory. The core idea is that magic always comes from some **source**. This source can be an item, or simply be a part of you - as is the case with sorcerers.
