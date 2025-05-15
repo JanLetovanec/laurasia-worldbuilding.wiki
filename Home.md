@@ -55,6 +55,9 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[The unified theory of magic]]
     - [[Goron's classification of magical styles]]
     - [[Theories of magic (and their weakpoints)]]
+* **Organizations**
+  - **High Places**
+    - [[League of Kingdoms]] - Politicians, rulers, and diplomats. All desperately trying to keep peace
 * **Miscellaneous** 
   - [[Hisotrian's nightmare]] - A "few" misplaced buildings that make no sense according to history
 
