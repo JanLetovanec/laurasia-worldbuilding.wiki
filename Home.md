@@ -49,6 +49,12 @@ Feel free to take a look around... so far here are the pages that are "done":
   - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
   - [[Ragnarian Giants]] - Stories bound in scarlet and hidden away... until they could be read again.
   - [[Redcoats - Investigative Division]] - Brilliance of mind combined with might of steel. A bane of rogue mages.
+* **Natural science**
+  - [[Elven metals]] - TODO
+  - **Magic**
+    - [[The unified theory of magic]]
+    - [[Goron's classification of magical styles]]
+    - [[Theories of magic (and their weakpoints)]]
 **TBS**
 
 [[Redcoats]] - Lynxian police, waging the never ending war on crime.
