@@ -1,7 +1,7 @@
 # The Inquisition
 
-> **We see. We know. We act.**
-> - Inquisition's motto
+> **We see. We know. We act.**<br>
+> -- Inquisition's motto
 
 Also known as *Eye of gods*, or *The all-seeing eye*.
 
