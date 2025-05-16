@@ -58,10 +58,10 @@ Feel free to take a look around... so far here are the pages that are "done":
 * **Organizations**
   - **High Places**
     - [[League of Kingdoms]] - Politicians, rulers, and diplomats. All desperately trying to keep peace
+    - [[Redcoats]] - Lynxian police, waging the never ending war on crime.
 * **Miscellaneous** 
   - [[Hisotrian's nightmare]] - A "few" misplaced buildings that make no sense according to history
 
 **TBS**
 
-[[Redcoats]] - Lynxian police, waging the never ending war on crime.
 - [[The Inquisition]] - The righteous seekers of truth. A force against corruption. And a glorified detective agency - all in one neat bundle. 
