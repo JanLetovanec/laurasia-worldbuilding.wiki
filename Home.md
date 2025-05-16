@@ -60,6 +60,11 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[League of Kingdoms]] - Politicians, rulers, and diplomats. All desperately trying to keep peace
     - [[Redcoats]] - Lynxian police, waging the never ending war on crime.
     - [[The Inquisition]] - The righteous seekers of truth. A force against corruption. And a glorified detective agency - all in one neat bundle.
+  - **Criminal / Underground**
+    - [[The Black Guild]] - Pirates, black market, and smuggling. Anything for a glint of gold!
+    - [[Petals of black rose]] - Sometimes you need muscles to do your dirty work. Petals are those muscles.
+    - [[Pawn's gambit]] - Spymasters, scouts and messengers. Information is the true currency and Pawns know it.
+    - [[The Great Player]] - Diplomats, politicians and double-agents. Changing the course of history for power and favours.
 * **Miscellaneous** 
   - [[Hisotrian's nightmare]] - A "few" misplaced buildings that make no sense according to history
 
