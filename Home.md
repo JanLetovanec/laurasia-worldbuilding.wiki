@@ -65,6 +65,8 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Petals of black rose]] - Sometimes you need muscles to do your dirty work. Petals are those muscles.
     - [[Pawn's gambit]] - Spymasters, scouts and messengers. Information is the true currency and Pawns know it.
     - [[The Great Player]] - Diplomats, politicians and double-agents. Changing the course of history for power and favours.
+  - [[Dead man's cape]] - Keen but unseen - vigilantes of the eastern lands. What secret does this ancient order hold?
+  - [[Steelboots mercenary companies]] - Centuries of martial prowess and ironclad resolve. More to than just strong arms and tempered steel.
 * **Miscellaneous** 
   - [[Hisotrian's nightmare]] - A "few" misplaced buildings that make no sense according to history
 
