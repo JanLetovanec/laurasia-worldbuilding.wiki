@@ -71,7 +71,11 @@ Feel free to take a look around... so far here are the pages that are "done":
   - [[Hisotrian's nightmare]] - A "few" misplaced buildings that make no sense according to history
 
 **TBS**
-[[Independent land of Acaadia]]
-[[Battle of Tomaros pass]]
-[[Ragnarian-Lynxian war]]
+* [[Independent land of Acaadia]]
+* [[Battle of Tomaros pass]]
+* [[Ragnarian-Lynxian war]]
+* [[Infinite Desert]]
+* [[Fort Bai Lo]] (Lynxia)
+* [[Empress of Iron]]
+* [[Kingdom of Kolkia]]
  
