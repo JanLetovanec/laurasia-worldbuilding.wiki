@@ -1,7 +1,7 @@
 # Steelboots mercenary companies
 
 > **It will be done**<br>
-> -Motto of Steelboots mercenary companies
+> -- Motto of Steelboots mercenary companies
 
 ## Overview
 Steelboots is term used to described a family of mercenary companies. They share a common past, some You would be hard-pressed to find any organization better equipped and disciplined then these.
@@ -61,7 +61,7 @@ Many join for glint of gold, some for the stories they tell, some genuinely beli
 
 # The Boots
 
-> "You can achieve much with kind words. You also achieve much more with kind words and a sword."<br>
+> "**You can achieve much with kind words. You also achieve much more with kind words and a sword.**"<br>
 > -- Commander Diplomat
 
 ### History
@@ -95,10 +95,136 @@ If you want to have something done in clean and (mostly) legal manner Boots are 
 
 # The Shield
 
+> "**Nobody invades Nordmenia in winter... unless you're The Shield.<br> 
+> In which case you still don't invade Nordemnia in winter.**"<br>
+> -- Historian Jorn Kleivik
 
+## History
+**The Shield** is the first company to branch off the Steelboots. This happened shortly after the **Orcish invasion**. During these times Orcs lost a lot of land to human kindoms until Elves negotiated some form of peace. [[Bryten kingdom]] was quickly expanding its reach and forming colonies at various corners of Laurasia. Boots were employed to protect its wide borders and this proved to be very difficult for a one cohesive unit. The split first began as a change in power structure, but eventually it became clear the new company needs to be born - **The Shield**.
+
+In their early years, once counter-attacks were less and less common, Boots moved on with their own business, while the Shield remained protecting the colonies. In fact, it was during this time most of the colonies declared independence. Much to everyone's surprise, there was little backlash from [[Bryten|Bryten Kingdom]]. They were even still bankrolling the enlistment of The Shield on their behalf!
+
+Regardless, after the [[Treaty of Turrimton]] situation became more stable for the colonies and thus Shield could focus elsewhere. There a couple of minor contracts (at least as far we know) they picked along the way, but after a couple of years they settled near the edges of [[Infinite Desert]]. Historians speculate they got a contract from [[Lynxian empire]], though nothing is confirmed. Over the years they picked up a couple of more contracts from various other parties, all situated in / around the Infinite Desert - a couple of escorts, few assassinations - the usual. Historians believe they were looking for something in the desert. Others think they just became good at navigating the desert and so capitalized on their advantage.
+
+Whatever was their game, they left Eastward for seemingly no reason. To [[Nordmenia]]. In winter. Which sounds like a bad idea - because it is. That leads us to believe they ought to have some sort of an urgent contract there. However, The Shield stayed in Nordmenia for just under a decade. The Shield was fairly secretive as far as Steelboots go, so naturally we only have speculations and rumours. We do know that their numbers shrank significantly (by factor of 2 according to the best sources). However, this was not due to mortality rates, but rather due to increased churn rate of soldiers. I suppose you really can't invade Nordmenia in winter...
+
+They later stood away from [[Ragnarian-Lynxian war]] and focused their attention on **Southern waters**. At first, everyone thought they are just picking up random jobs across the seas just to get away from the fires of war. Later, we found out that they were actually on a mission all along (and the random jobs were just quick opportunities along the way). The real mission was to sink the flagship of the legendary member of [[The Black Guild]] - the one and only [[John Firebrand]]. And it turns out, the legendary criminal that survived decades of prosecutions is pretty good at evading mercenaries too. Well, given the relentless resolve of Steelboots, his ship was sunk. With the infamous pirate on board.
+
+After the war and with their business in the saltwaters concluded, The Shield stayed quiet for the most part. Whether they were working on something secret, or whether they were just picking small jobs here and there is anyone's guess.
+
+That being said, there is one contract that is worth mentioning. **Dwarves** enlisted The Shield for something. Dwarves do not like outsiders on their island, not to mention in their underground tunnels! How and why they reached out to The Shield is great source of conspiracy theories and debates. We only know 2 things about the contract - The Shield only sends a couple of squads on the island, and they generally get back as far as we can tell. Secondly, this seems to be periodic and still ongoing contract. They send some troops each year, roughly around the same time.
+
+## Relationships & reception
+The Shield is well respected by their peers, especially **The Gate**. They are on good terms with almost all the other companies (with exception of the Boots). It is often the case they exchange wisdom of what works and what does not, trade intel for resources or vice versa.
+
+As for the outer world, things are more interesting. The original Bryten colonies are fond of them, since that is where they began. Bryten, however, is somewhat passively aggressive towards the Shield. They still remain neutral publicly, but if you read between the lines, it is clear Brytens are not really happy with the Shield.
+
+Other kingdoms merely seem to recognize the existence of the Shield and have respect for their skills and abilities.
+
+As for the minor states, [[Nomads of the Infinite Desert]] are generally angry with them, as they trade in assassins and other services of legally questionable nature, Shield's business in the desert likely had something to do with the decrease of criminality around that region. On the opposite side of the spectrum, there is a mutual camaraderie between **Nordmen** and the Shield.
+
+Elves, naturally, scoff at any mercenary company. Steelboots or otherwise. 
+   
+## Misc
+There are two things The Shield is renown for. Secrecy and Resilience. If needed Shield can keep their mouth shut. As you can see, we only know a fraction of their history (and not for a lack of trying), which is a considerable feat for organization of this size and publicity.
+
+They are also surprisingly good at working in harsh environments and adapt quickly. Their resilience may (arguably) be second only to Nordmen. Whether it is salty waters of sea, sandy dunes of Infinite desert or snows of Nordmenia - they can cope with it.
 
 # The Tower
 
+> "**We call them traitors, for we did not heed their warnings...**"<br>
+> -- Guardian Cailin
+
+## History
+The rest of the companies (i.e. *The Tower*, *The Chain*, and *The Gate*) were founded after the [[Treaty of Turrimton]] was signed. This was fairly pivotal point in the history of Steelboots. You see, there was a mutual enemy and a need to work together during the Orcish invasion. Steelboots grew in size significantly during that time.
+
+However, since the treaty was signed, it sent a signal that things were okay, at least for a time. As Steelboots could catch a breath and think for a moment, it was obvious that there was a lot of contradicting ideology and goals within the company. Without the outside threat that would unify them, it began to fell apart. The obvious solution was to split the company.
+
+The premise of the tower was to be more stable and more grand. They did not like the idea of having multiple active contracts, and preferred to only have one, or at most multiple contracts for same entity. They believed working for multiple entities might introduce conflicts of interests. With this in mind, it appears they were forced to pick a side, specifically [[Lynxian empire]]. Mind you, that this was early human history, and Lynxia was fairly little kingdom, not the militaristic superpower it is today. We could safely say they were the underdogs of those ages, and between the invading parties and natural forces it seemed it was a miracle they even survived. However, you might have noticed, from your other history classes, that there are (inexplicably) a lot of dwarven mines scattered around Lynxia and many of them still contain valuable metals and gems to this day. This fact, arguably, changed the course of history. Since Lynxians were in dire need of more soldiers and were sitting on a considerable amount of gold, there was a solution - a perfect job for **The Tower**. They worked almost exclusively for Lynxia.
+
+They became the advisors and muscle in the early days of Lynxia, acting as a buffer, while Lynxians developed their own armies and ambitions. They later used those armies to expand and used The Tower only as advisors rather than front-lines. At this point, Tower was mainly only deployed on the borders with **Infinite desert** after Lynxians conquered that territory. There was some inter-play with The Shield, but all-in-all, with their flanks covered Lynxians focused their expansion to the north and east. However, after a couple of years they reached a dead end. Nordemenian weather made it impossible to move further north-east and [[Galicia|Republic of Galicia]] was well protected by mountains surrounding the region, which was not what the Lynxian troops were trained for.
+
+It seemed the situation was relatively under control, since the expertise of Lynxian troop in direct and fair combat surpassed even the Steelboots and the size of their army was not to be taken lightly. Lynxians relied on Tower's support less and less. However, it would not be Lynxia without a ton of bad luck. It was hit by floods from the north, drought from the west and the central Lynxia was hit by earthquakes. This resulted in multiple mass uprisings. When **Tower** refused to suppress the revolts by force, they were transferred to [[Fort Bai Lo]]. It is not clear what happened, but we can speculate Lynxian emperor at the time called in **The Chain** in desperation. The plan seemed to have back-fired as he was assassinated in a coup half a year later.
+
+After that, chaos ensued. With nobody supplying the Tower with gold, resources, and orders, they mostly just sat idle getting some minor contracts in the area to protect and escort a couple of nobles. In addition, there was near constant struggle for the throne. One coup followed another. People were unhappy. Military received contradictory orders all the time. Something bad was bound to happen.
+
+And indeed, [[Nomads of the Infinite Desert]] saw this chaos as an opening. There was a small invasion, but around this time, **Lynxian powder** became common place for wealthy Lynxian nobles and generals.The offensive was fairly easily repressed by *certain military unit*. People tend to label them rogue and paint them as the *independent heroes*, but keep in mind there was no authority, no emperor... so the notion of *rogue unit* is a bit blurry here.
+
+However, this unit is fairly important, as the general leading this unit, which almost single-handedly defended the eastern border, is no other then soon-to-be [[Empress of Iron]].
+
+Unfortunately, at the same time, some other unit supposedly received orders to conduct a raid on a [[Ragnarian|Ragnarian empire]] camp dangerously close the Lynxian borders. While the raid itself was a success, this proved to be a grave mistake. This provoked Ragnarians and started the [[Ragnarian-Lynxian war]]. Whether the war would happen anyway is matter of debates and in general a touchy subject for both. Shortly after the raid, **Empress of Iron** declared herself an *Empress*, and almost immediately started to fix all the damage. She tried to unify the broken country - only to be hit by a new war in a couple of weeks.
+
+While this may seem unrelated to the history of the Tower, they WERE stationed at **Fort Bai Lo** - also known as **Towering Bastion**. It was the last major fort, closest to the Lynxian-Ragnarian border. Given their size and training, they had to know Ragnarians are preparing for a full-blown campaign and were about to launch an attack. At the same time, they had no real contract, nobody was paying them and they saw the broken country in disarray and chaos.
+
+We know the Tower left Lynxia a couple of weeks before Rangarian attack, but we don't know why. Some say they warned Lynxians, but their warnings were dismissed. Others, namely Lynxians, see them as traitors - running away to save their skin.
+
+Afterwards, they almost exclusively took only advisory contracts around the Eastern continent for almost any interested party. We even have the original contracts for most of these. Almost anyone had at least once requested their advice. Seeing a war happening at their doorstep [[Galicia|Republic of Galicia]] wanted to know how best to bolster their borders, [[Brytens|Bryten Kingdom]] were almost always moving troops somewhere, and wanted to know what the proper routes should be. **Nomads** tried to employ them a couple of times, probably for their deep knowledge of Lynxian military strategies and wanted to get a foothold in their territory. However, they were denied all the time - it is, after all, why they left The Boots, to prevent conflicts like this.  
+
+## Present
+During the last years of the war, Tower moved to [[Kingdom of Kolkia]] on the Western continent.
+
+However, we know they are now protecting those lands as the contract is now in public domain. The contract is still active and The Tower was not redeployed elsewhere since. There is a fair amount of wild-life attacking from the south and a lot of bad will from orcs from the north, but during the long history of the kingdom they were managing to get along just fine. We can only speculate why they thought hiring an elite and expensive mercenary company was a good idea.  
+
+## Relationships & reception
+Since the war, Lynxia actively hates The Tower (for obvious reasons). They have never accepted any aid or reached out to the The Tower since they left.
+
+Nomads, albeit they initially concerned (since they worked mostly for their enemies), eventually reached out and today they are on somewhat good terms with the Tower, although there is still some bad.
+
+Surprisingly **Ragnarians**, Lynxia's sworn enemy, are quite fond of The Tower.
+
+The rest is generally on good / netural terms with them.
+
+As for their peers, they might just be the most popular. Partly because they have quite some fighting under their belts, but also because they worked for one nation for so long and yet they did not compromise their values or values of the Steelboots group. They also maintain good relationships with all other **Senior officers** and update them whenever they think it is helpful.
+  
+## Misc
+The Tower is known for their strategic prowess more than anything else. They are capable fighters - as all other companies are, but strategy is what distinguishes them from others. Their advice is highly sought after.
+
+They are also the go-to (non-lynxian) experts in regards to Lynxian weaponry, history and tactics... however, given their stalwart nature, it is unlikely you get anything out of them that is not public knowledge.
+
 # The Chain
 
+> "**The Chain. They are brutal... but honourable.**"<br>
+> -- Advisor Lathrael
+
+Steelboots companies each have different ideals of what the group stands for. The promise of **The Chain** is simple: gold.
+
+They are cold and merciless. But first and foremost - efficient. Many may mistake this quality for blood-thirst and recklessness when it is anything but. They are lawful in their nature - fulfilling all of the contract and only the contract, using the shortest possible route. This usually means a lot of collateral damage and losses on both sides. 
+
 # The Gate
+
+> "**Gate is to the Inquisition what Boots is to the League.**"<br>
+> -- Historian Philips
+
+## History
+They fractured off the Boots after the [[Treaty of Turrimton]]. The idea Gate had for the group were somewhat different to what others had in mind. While many joined the mercenaries for gold and fame, **The Gate** saw itself as a force for good.
+
+Their early history was not impressive. They mostly just picked up random jobs for minor earldoms who did not heave army of their own. They protected nations from the wildlife, escorted nobles, guarded borders. While they still were payed for their contracts, they were considerably cheaper than their counter-parts. However, they only took the contracts when they deemed a country in need of their help. This was mostly fine, but it did go wrong once.
+
+During those times [[Ragnaria|Ragnarian Empire]] was little more than a city state. Now, you could easily point out signs and what-not and you could predict what would happen. But keep in mind that this was just one out of potentially hundreds of contracts the Gate took. Ragnarians, being master strategists (even back then), abused the protection they received. They stationed the Gate on the borders and kept them misinformed on what was happening inside the country. Soon enough, Ragnaria started invading neighboring empires, which is not something Gate would just let slide. However, they were strategically posted on the edges of the empire, with limited supply. To them, it seemed as a losing battle, the nation fighting for survival. Plus they still likely were bound by the contract (although that is subject to speculations). In addition, as if these measures were not enough, Ragnarians were careful not to fire the first arrow - Ragnarians only fight *defensively*. The fact that they practically baited the raids or attacks in the first place is usually lost to history...
+
+Regardless, after a couple of years it was obvious that Ragnaria is not the victim here. Gate dropped all contract offers and moved out. We have contradicting records at this point. We know for sure that they eventually landed in [[Republic of Galicia]], but some sources claim they stopped at Nordmenia first, where they met up with The Shield. This is strange as it does not match anything we have from Shield.
+
+Having just learned that their usual mode of operation (helping out nations at random) will not work in the long run, they decided to work for some neutral organization. One that is aligned with their ideals. That org, of course, is [[The Inquisition]].
+
+If **Inquisition** is *eye of gods* then The Gate is the *hand of gods*. The unique pairing of elite detectives and army of zealous mercenaries is a potent combination. Inquisitors would determine what happened, track down the culprit... and the Gate would put them down. They were working on some high profile missions and allowed Inquisition to now not only seek out the evil, but also prosecute it.
+
+This went for quite some time - even through all of the **Ragnarian-Lynxian war**. And would even probably last to this day.
+
+However, once they were laying siege to a castle of certain Lich to retrieve an artifact. The details about the artifacts are not well-known today. We know it was spherical and filled with blue substance (or the sphere itself was blue - records were not clear) and most importantly it was seriously endangering the weave. Some say this was an Elven conspiracy to get rid of the The Gate and The Inquisition, but the artifact was truly tearing the weave which is something Elves particularly do not like. 
+
+Either way, the artifact was retrieved but Gate learned it was cursed. Specifically, the curse would summon an army of aberrations 7 days after it was removed from the vicinity of the castle. Gate quickly evacuated the local area, and dug-in in [[The Boarstall tower]]]. All of the Gate was there and they called-in an arcane advisor, **Vulwynn Presgella** to help them. On the 7th day, the hell broke loose. We only have the chronicler's scribbles during the attack, but we know people were dying left, right, and center. Even though The Gate put up a good fight, they were outnumbered 100 to 1. The monsters just ran them over. We do not know whether their heroic last stand was in vein. The artifact was never found. The Gate's scribe died in the battle so after his death we have no documents from the attack. Interestingly, the body of the advisor (Vulwynn Presgella) was never found too.
+
+Today, there is a constant blue rain in the area. **The Boarstall tower** is open to the public and now serves as a monument to sacrifice of men and women of The Gate.
+  
+## Relationships & reception
+General public regards the companies as heroes who fell to save the rest. Given they are disbanded now, not much else is happening there. Interestingly, even **Elves**, who really do not like soldiers and mercenaries, occasionally visit The Boarstall tower to pay their respects.
+
+Their peers mostly regard them as *that naive company*, but also respect their dedication and sacrifice. **Boots** is the only company of the group that publicly visits The Boarstall tower and donates money for its maintenance.
+
+## Misc
+The company is now disbanded but when it still functioned, it was regarded by with respect by general public. They presence meant security and stability for most.
+
+But it also foreshadowed that something bad is happening in the vicinity.
+
+# See also
+* [[The Boarstall tower and the blue rain]] - Reminder of sacrifice. A warning to the brave.
