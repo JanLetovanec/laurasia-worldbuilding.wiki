@@ -103,12 +103,14 @@ Two is more than one, after all.
 ## Aspect of Sharing
 All things are instinctively greedy, at least according to Nordmen. It is only by the will of humans (and other sapient beings) to reject such notion. To distinguish themselves from the lowly animals.
 
-And thus, it is only humane to share your bread with those who need it more. Allow a stranger to spend a night. Or the otherway around – suffer through adversities with a friend, work a shift for a college.
+And thus, it is humane to share your bread with those who need it more. Allow a stranger to spend a night in your dwelling. Or the other way around – suffer through adversities with a friend, work a shift for a colleague.
 
-Nordmen may seem to outsiders as Lone wolves when they anything but. They understand that one day you give and another you are given.  
+Nordmen may seem to outsiders as *lone wolves* when they are anything but. They understand that one day you give and another you are given.  
 
 ## Aspect of Peace
-Arguably, out of all the Laurasian cultures, Nordmen know best that people are fallible. Failure, of any kind, is human. We should not dwell on their failures any more we do on broken leg. Even the most righteous slip. Even the brightest fires will die out. We should not let cold hold dominion for long. We should learn to forgive and improve from our mistakes, rather than punish them. It is customary to let a wild wolf into the village and feed them, on every winter solstice. This is a remembrance of the time when Audr forgave Borun and let him back into the village after all his crimes. Borun ate his meal thanked Audr and left the village. That year, the winter was a little less cold…  
+Arguably, out of all the Laurasian cultures, Nordmen know best that people are fallible. Failure, of any kind, is human. We should not dwell on their failures any more we do on broken leg. Even the most righteous slip. Even the brightest fires will die out. We should not let cold hold dominion for long. We should learn to forgive and learn from our mistakes, rather than punish them. 
+
+It is customary to let a wild wolf into the village and feed them, on every winter solstice. This is a remembrance of the time when Audr forgave Borun and let him back into the village after all his crimes. Borun ate his meal thanked Audr and left the village again. That year, the winter was a little less cold…  
 
 ## Domains & Symbol
 Miniature of manmade tool, usually hammer.    
