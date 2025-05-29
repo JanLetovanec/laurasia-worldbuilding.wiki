@@ -36,6 +36,8 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Republic of Galicia]] - Wealth, intrigue and politics - the cornerstones of Galicia
     - [[Galician pantheon]] - Twisted words of love, betrayal, and anger
     - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
+ - **Independent land of Acaadia**
+    - [[Independent land of Acaadia]] - Home to the most prestigious university in all of Laurasia
 * **Titles & Profesions**
   - **Acadic Honorifics**
     - [[Acadic Honorifics]] - The most prestigous degrees curious mind can achieve
@@ -72,7 +74,6 @@ Feel free to take a look around... so far here are the pages that are "done":
 
 **TBS**
 
-* [[Independent land of Acaadia]]
 * [[Battle of Tomaros pass]]
 * [[Ragnarian-Lynxian war]]
 * [[Infinite Desert]]
