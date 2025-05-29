@@ -26,6 +26,7 @@ Feel free to take a look around... so far here are the pages that are "done":
   - **Elvaria**
     - [[Elven kingdom]] - Mages, scholars, and flying cities.
     - [[Elven Pantheon]] - Pantheon of one... as all non-human pantheons go. 
+    - [[Legend of elven swords]] - When elven metals meet the forge, legends are born.
   - **Nordmenia**
     - [[Nordmenia]] - Pinnacle of human stubbornness and resilience.
     - [[Nordmenian Pantheon]] - Stories of futile struggles but also... of hope.
