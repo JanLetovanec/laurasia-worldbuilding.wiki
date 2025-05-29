@@ -38,6 +38,7 @@ Feel free to take a look around... so far here are the pages that are "done":
     - [[Galician Noble titles]] - Glimpse into the power hierarchy of Galician nobility 
   - **Independent land of Acaadia**
     - [[Independent land of Acaadia]] - Home to the most prestigious university in all of Laurasia
+    - [[Acadic Honorifics]] - The most prestigous degrees curious mind can achieve
 * **Titles & Profesions**
   - **Acadic Honorifics**
     - [[Acadic Honorifics]] - The most prestigous degrees curious mind can achieve
